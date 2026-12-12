@@ -1,0 +1,11 @@
+{
+  "name": "vnceremony2027",
+  "description": "Vietnamese Ceremonial Offering Dataset: 21 Trọn Gói Categories, Central Kitchen HACCP Thermal Constants & 4-Tier GTGT Rates (2027)",
+  "homepage": "https://docungthienphuc.com/",
+  "authors": [
+    "CÔNG TY TNHH ĐỒ CÚNG THIÊN PHÚC"
+  ],
+  "copyright": "Copyright © 2027 CÔNG TY TNHH ĐỒ CÚNG THIÊN PHÚC (MST 0317454404)",
+  "license": "MIT",
+  "targetType": "library"
+}
